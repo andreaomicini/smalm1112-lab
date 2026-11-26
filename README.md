@@ -1,6 +1,6 @@
 # Lab – Multiagent Systems LM 2011/2012
 
-![SMA 11·12 course logo](logo/sma1112-tile-green.svg)
+![SMA 11·12 course logo](logo/sma1112-tile-colour.svg)
 
 The material for the **lab** of the course of Multiagent Systems LM (*Sistemi
 Multiagente LM*), Academic Year 2011/2012—module 2, Danilo Pianini, with Andrea
